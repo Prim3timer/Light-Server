@@ -1,0 +1,1 @@
+28/08/2025	22:15:52	dc7c4da8-cb13-4957-a346-3101748a9faa	TypeError	fsPromises.readFil is not a function
